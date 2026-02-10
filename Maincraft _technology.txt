@@ -1,0 +1,86 @@
+#sum of two nos
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print("Sum =", a + b)
+
+#even or odd checker
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+
+
+
+
+n = int(input("Enter a number: "))
+fact = 1
+
+for i in range(1, n + 1):
+    fact = fact * i
+
+print("Factorial =", fact)
+
+
+
+
+
+
+n = int(input("Enter number of terms: "))
+
+a, b = 0, 1
+print("Fibonacci sequence:")
+
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+
+
+
+
+
+text = input("Enter a string: ")
+print("Reversed string:", text[::-1])
+
+
+
+
+
+word = input("Enter a word: ")
+
+if word == word[::-1]:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
+
+
+
+
+
+year = int(input("Enter a year: "))
+
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print("Leap year")
+else:
+    print("Not a leap year")
+
+
+
+
+
+num = int(input("Enter a number: "))
+temp = num
+sum = 0
+digits = len(str(num))
+
+while temp > 0:
+    digit = temp % 10
+    sum += digit ** digits
+    temp //= 10
+
+if sum == num:
+    print("Armstrong number")
+else:
+    print("Not an Armstrong number")
